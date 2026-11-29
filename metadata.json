@@ -1,0 +1,6 @@
+{
+  "name": "PisethAi",
+  "description": "Multilingual AI workspace for global chat, study research, free image creation, free video generation, and 200+ specialized tools. MadeBy: TryPiseth.LLC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
